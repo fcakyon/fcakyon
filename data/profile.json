@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "scholar_profile": "RHGyDE0AAAAJ",
-  "scholar_citations": 2596,
+  "scholar_citations": 2626,
   "open_source": [
     {
       "name": "SAHI",
@@ -20,7 +20,7 @@
       "metrics": {
         "stars": 5619,
         "forks": 795,
-        "downloads_month": "143k"
+        "downloads_month": "141k"
       }
     },
     {
@@ -37,9 +37,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/b0644bb45f1eec90/claude-codex-settings.jpg",
       "featured": true,
       "metrics": {
-        "stars": 1221,
+        "stars": 1222,
         "forks": 116,
-        "downloads_total": 89701
+        "downloads_total": 90656
       }
     },
     {
@@ -57,7 +57,7 @@
       "metrics": {
         "stars": 492,
         "forks": 42,
-        "downloads_total": 10427
+        "downloads_total": 10925
       },
       "traffic_branch": "traffic-data"
     },
@@ -76,8 +76,8 @@
       "image_fit": "zoom-out",
       "featured": true,
       "metrics": {
-        "stars": 63818,
-        "forks": 12055,
+        "stars": 63843,
+        "forks": 12057,
         "downloads_month": "5M"
       }
     },
@@ -86,7 +86,7 @@
       "url": "https://github.com/fcakyon/claude-code-with-codex",
       "repo": "fcakyon/claude-code-with-codex",
       "metrics": {
-        "stars": 52,
+        "stars": 53,
         "forks": 10
       },
       "description": "A Rust package for using Claude Code with Claude, Codex, Kimi, Grok, and Cursor."
@@ -253,7 +253,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/05c7b32d62953a16/yolo26.png",
       "featured": true,
       "metrics": {
-        "citations": 539
+        "citations": 558
       }
     },
     {
@@ -279,7 +279,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5309f012f4a5b21e/sahi.png",
       "featured": true,
       "metrics": {
-        "citations": 1187
+        "citations": 1195
       }
     },
     {
@@ -302,7 +302,7 @@
       "year": 2023,
       "scholar_id": "hC7cP41nSMkC",
       "metrics": {
-        "citations": 58
+        "citations": 60
       }
     },
     {
@@ -322,7 +322,7 @@
       "year": 2022,
       "scholar_id": "qxL8FJ1GzNcC",
       "metrics": {
-        "citations": 38
+        "citations": 39
       }
     },
     {
