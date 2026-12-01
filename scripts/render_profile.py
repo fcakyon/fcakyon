@@ -10,6 +10,8 @@ CLOUDFLARE_API_TOKEN, a repository secret in CI, or locally the token file
 ~/.config/akyonlabs/cloudflare-r2-token.
 """
 
+from __future__ import annotations
+
 import hashlib
 import html
 import json
@@ -148,9 +150,7 @@ def card_stats(section: str, item: dict) -> list[str]:
         for key in item["card_metrics"]:
             value = item["metrics"][key]
             stats.append(
-                f"{value:,} {METRIC_LABELS[key]}"
-                if isinstance(value, int)
-                else f"{value} {METRIC_LABELS[key]}"
+                f"{value:,} {METRIC_LABELS[key]}" if isinstance(value, int) else f"{value} {METRIC_LABELS[key]}"
             )
         return stats
     if section == "papers":
@@ -182,10 +182,7 @@ def render_card(section: str, item: dict) -> str:
         if item.get("image_fit")
         else "card"
     )
-    stats = "".join(
-        f'<span class="stat">{html.escape(value)}</span>'
-        for value in card_stats(section, item)
-    )
+    stats = "".join(f'<span class="stat">{html.escape(value)}</span>' for value in card_stats(section, item))
     return (
         f'<article class="{card_class}">'
         f'<div class="media"><img src="{item["image"]}" alt=""></div>'
@@ -223,9 +220,7 @@ def chrome_path() -> str:
         shutil.which("chromium"),
         "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
     ]
-    executable = next(
-        (path for path in candidates if path and Path(path).exists()), None
-    )
+    executable = next((path for path in candidates if path and Path(path).exists()), None)
     if not executable:
         raise FileNotFoundError("Chrome was not found; set CHROME_PATH")
     return executable
@@ -257,9 +252,7 @@ def upload(path: Path) -> str:
     return f"{CDN_URL}/{key}"
 
 
-def render_screenshot(
-    executable: str, input_path: Path, width: int, height: int
-) -> Path:
+def render_screenshot(executable: str, input_path: Path, width: int, height: int) -> Path:
     """Render one prepared card page with headless Chrome.
 
     Args:
@@ -281,6 +274,8 @@ def render_screenshot(
             "--hide-scrollbars",
             "--log-level=3",
             "--no-sandbox",
+            "--password-store=basic",
+            "--use-mock-keychain",
             "--force-device-scale-factor=1",
             f"--window-size={width},{height}",
             f"--screenshot={png_path}",
@@ -299,8 +294,7 @@ def render_screenshot(
 def render_cards(data: dict) -> dict[str, str]:
     """Render and upload every featured card in light, dark, desktop, and mobile forms.
 
-    A featured item whose `image` is still a local path is uploaded first, and its
-    field is set to the CDN URL.
+    A featured item whose `image` is still a local path is uploaded first, and its field is set to the CDN URL.
 
     Args:
         data (dict): Canonical profile data, updated in place with uploaded image URLs.
@@ -343,9 +337,7 @@ def render_cards(data: dict) -> dict[str, str]:
                         input_path.write_text(page)
                         jobs[name] = (input_path, layout["width"], height)
         with ThreadPoolExecutor(max_workers=4) as executor:
-            urls = executor.map(
-                lambda job: upload(render_screenshot(executable, *job)), jobs.values()
-            )
+            urls = executor.map(lambda job: upload(render_screenshot(executable, *job)), jobs.values())
             return dict(zip(jobs, urls))
 
 
@@ -371,7 +363,9 @@ def render_picture(config: dict, item: dict, cards: dict[str, str]) -> str:
     if animations := item.get("animated_cards"):
         for variant, condition in variants:
             media = " and ".join(filter(None, (condition, "(prefers-reduced-motion: no-preference)")))
-            animation_sources.append(f'<source media="{media}" srcset="{html.escape(animations[variant], quote=True)}">')
+            animation_sources.append(
+                f'<source media="{media}" srcset="{html.escape(animations[variant], quote=True)}">'
+            )
     still_sources = [
         f'<source media="{condition}" srcset="{cards[f"{prefix}-{variant}"]}">'
         for variant, condition in variants
@@ -402,11 +396,7 @@ def render_readme(data: dict, cards: dict[str, str]) -> None:
     lines = []
     for section, config in SECTIONS.items():
         lines.extend([f"## {config['title'].lower()}", "", "<p>"])
-        lines.extend(
-            render_picture(config, item, cards)
-            for item in data[section]
-            if item.get("featured")
-        )
+        lines.extend(render_picture(config, item, cards) for item in data[section] if item.get("featured"))
         lines.extend(["</p>", "", f"[{config['view']}]({config['page']})", ""])
     gallery = "\n".join(lines).rstrip()
     path.write_text(f"{before}{README_START}\n\n{gallery}\n\n{README_END}{after}")
@@ -431,9 +421,7 @@ def render_markdown(data: dict) -> None:
             if section == "papers":
                 citations = item["metrics"]["citations"]
                 count = f"{citations:,} citation{'s' if citations != 1 else ''}"
-                lines.append(
-                    f"- [{item['title']}]({item['url']}) ({item['venue']}, {item['year']}, {count})"
-                )
+                lines.append(f"- [{item['title']}]({item['url']}) ({item['venue']}, {item['year']}, {count})")
             elif section == "patents":
                 lines.append(
                     f"- [{item['title']}]({item['url']}) ({item['number']}, {item['assignee']}, {item['status'].lower()} {item['year']})"
@@ -450,13 +438,9 @@ def render_markdown(data: dict) -> None:
             elif section == "open_source":
                 stars = item.get("metrics", {}).get("stars")
                 total = f" ({stars:,} stars)" if stars is not None else ""
-                lines.append(
-                    f"- [{item['name']}]({item['url']}){total}: {item['description']}"
-                )
+                lines.append(f"- [{item['name']}]({item['url']}){total}: {item['description']}")
             else:
-                lines.append(
-                    f"- [{item['name']}]({item['url']}): {item['description']}"
-                )
+                lines.append(f"- [{item['name']}]({item['url']}): {item['description']}")
         (ROOT / config["page"]).write_text("\n".join(lines) + "\n")
 
 

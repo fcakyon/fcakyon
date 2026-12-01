@@ -701,17 +701,17 @@
       }
     },
     {
-      "name": "OpenScribe",
-      "url": "https://scribe.akyonlabs.com/",
-      "description": "Turn meetings into a graph of people, projects and tasks.",
-      "kind": "Meeting knowledge graph",
+      "name": "Alim",
+      "url": "https://alim.akyonlabs.com/",
+      "description": "Turn meetings and email into tasks with owners and due dates.",
+      "kind": "Meeting memory & tasks",
       "featured": true,
-      "image": "https://cdn.akyonlabs.com/fcakyon/static/d93df3c427865a3b/openscribe.webp",
+      "image": "https://cdn.akyonlabs.com/fcakyon/static/bc7db4d178cbc2cc/alim.webp",
       "animated_cards": {
-        "desktop-light": "https://cdn.akyonlabs.com/fcakyon/static/ceffd195a13901e6/products-openscribe-desktop-light.gif",
-        "desktop-dark": "https://cdn.akyonlabs.com/fcakyon/static/0568c7020f711be9/products-openscribe-desktop-dark.gif",
-        "mobile-light": "https://cdn.akyonlabs.com/fcakyon/static/8fbe88fccc47c9c3/products-openscribe-mobile-light.gif",
-        "mobile-dark": "https://cdn.akyonlabs.com/fcakyon/static/e6de62a1c59f4499/products-openscribe-mobile-dark.gif"
+        "desktop-light": "https://cdn.akyonlabs.com/fcakyon/static/4fea73d3159c0a7b/products-alim-desktop-light.gif",
+        "desktop-dark": "https://cdn.akyonlabs.com/fcakyon/static/6255852dbc90a449/products-alim-desktop-dark.gif",
+        "mobile-light": "https://cdn.akyonlabs.com/fcakyon/static/46502985d35e31af/products-alim-mobile-light.gif",
+        "mobile-dark": "https://cdn.akyonlabs.com/fcakyon/static/f159f0beeb9992fe/products-alim-mobile-dark.gif"
       }
     },
     {
