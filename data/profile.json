@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-03",
   "scholar_profile": "RHGyDE0AAAAJ",
-  "scholar_citations": 2635,
+  "scholar_citations": 2639,
   "open_source": [
     {
       "name": "SAHI",
@@ -18,8 +18,8 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5cd08a7b180f9d7b/sahi.jpg",
       "featured": true,
       "metrics": {
-        "stars": 5623,
-        "forks": 795,
+        "stars": 5627,
+        "forks": 796,
         "downloads_month": "139k"
       }
     },
@@ -37,9 +37,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/b0644bb45f1eec90/claude-codex-settings.jpg",
       "featured": true,
       "metrics": {
-        "stars": 1223,
+        "stars": 1226,
         "forks": 116,
-        "downloads_total": 92494
+        "downloads_total": 93626
       }
     },
     {
@@ -55,9 +55,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5babc9779f5db358/labrat.png",
       "featured": true,
       "metrics": {
-        "stars": 494,
+        "stars": 495,
         "forks": 42,
-        "downloads_total": 11513
+        "downloads_total": 11996
       },
       "traffic_branch": "traffic-data"
     },
@@ -76,8 +76,8 @@
       "image_fit": "zoom-out",
       "featured": true,
       "metrics": {
-        "stars": 63903,
-        "forks": 12066,
+        "stars": 63951,
+        "forks": 12067,
         "downloads_month": "5M"
       }
     },
@@ -236,7 +236,7 @@
       "url": "https://github.com/ultralytics/lite",
       "repo": "ultralytics/lite",
       "metrics": {
-        "stars": 44,
+        "stars": 45,
         "forks": 7
       },
       "description": "A fast, local workspace for coding agents and your shell."
@@ -253,7 +253,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/05c7b32d62953a16/yolo26.png",
       "featured": true,
       "metrics": {
-        "citations": 564
+        "citations": 566
       }
     },
     {
@@ -279,7 +279,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5309f012f4a5b21e/sahi.png",
       "featured": true,
       "metrics": {
-        "citations": 1198
+        "citations": 1200
       }
     },
     {

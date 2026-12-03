@@ -4,10 +4,10 @@
 
 Packages, developer tools, research code, and applications I maintain or created.
 
-- [SAHI](https://github.com/obss/sahi) (5,623 stars): Sliced inference for small object detection.
-- [Claude & Codex Settings](https://github.com/fcakyon/claude-codex-settings) (1,223 stars): Teaches your AI agent coding best practices.
-- [Lab Rat](https://github.com/fcakyon/labrat) (494 stars): Teaches AI agents how to conduct research like a PhD.
-- [Ultralytics](https://github.com/ultralytics/ultralytics) (63,903 stars): World's most used real-time vision AI models across 7 tasks.
+- [SAHI](https://github.com/obss/sahi) (5,627 stars): Sliced inference for small object detection.
+- [Claude & Codex Settings](https://github.com/fcakyon/claude-codex-settings) (1,226 stars): Teaches your AI agent coding best practices.
+- [Lab Rat](https://github.com/fcakyon/labrat) (495 stars): Teaches AI agents how to conduct research like a PhD.
+- [Ultralytics](https://github.com/ultralytics/ultralytics) (63,951 stars): World's most used real-time vision AI models across 7 tasks.
 - [Claude Code with Codex](https://github.com/fcakyon/claude-code-with-codex) (54 stars): A Rust package for using Claude Code with Claude, Codex, Kimi, Grok, and Cursor.
 - [Image Comparison](https://github.com/fcakyon/streamlit-image-comparison) (255 stars): A responsive before-and-after image component.
 - [SafeText](https://github.com/viddexa/safetext) (59 stars): Profanity detection and filtering for 13 languages.
@@ -23,4 +23,4 @@ Packages, developer tools, research code, and applications I maintain or created
 - [Content Moderation](https://github.com/fcakyon/content-moderation-deep-learning) (406 stars): Multimodal deep-learning tools for content moderation.
 - [Small Object Detection Benchmark](https://github.com/fcakyon/small-object-detection-benchmark) (203 stars): ICIP 2022 experiments for sliced object detection.
 - [SenBen](https://github.com/fcakyon/senben) (7 stars): The official benchmark and code for explainable content moderation.
-- [Ultralytics Lite](https://github.com/ultralytics/lite) (44 stars): A fast, local workspace for coding agents and your shell.
+- [Ultralytics Lite](https://github.com/ultralytics/lite) (45 stars): A fast, local workspace for coding agents and your shell.
