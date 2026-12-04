@@ -9,6 +9,8 @@ Packages, developer tools, research code, and applications I maintain or created
 - [Lab Rat](https://github.com/fcakyon/labrat) (495 stars): Teaches AI agents how to conduct research like a PhD.
 - [Ultralytics](https://github.com/ultralytics/ultralytics) (63,992 stars): World's most used real-time vision AI models across 7 tasks.
 - [Claude Code with Codex](https://github.com/fcakyon/claude-code-with-codex) (54 stars): A Rust package for using Claude Code with Claude, Codex, Kimi, Grok, and Cursor.
+- [Browser Network CLI](https://github.com/fcakyon/browser-network-cli) (2 stars): Record and inspect network requests from websites and Chrome extensions, then replay them from your terminal.
+- [pbauth](https://github.com/fcakyon/pbauth) (1 star): PocketBase Go plugin and React component library for social sign-in, email auth, and account linking.
 - [Image Comparison](https://github.com/fcakyon/streamlit-image-comparison) (255 stars): A responsive before-and-after image component.
 - [SafeText](https://github.com/viddexa/safetext) (59 stars): Profanity detection and filtering for 13 languages.
 - [Moderators](https://github.com/viddexa/moderators) (8 stars): Run content moderation models through one Python API or CLI.

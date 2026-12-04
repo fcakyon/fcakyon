@@ -92,6 +92,26 @@
       "description": "A Rust package for using Claude Code with Claude, Codex, Kimi, Grok, and Cursor."
     },
     {
+      "name": "Browser Network CLI",
+      "url": "https://github.com/fcakyon/browser-network-cli",
+      "repo": "fcakyon/browser-network-cli",
+      "metrics": {
+        "stars": 2,
+        "forks": 0
+      },
+      "description": "Record and inspect network requests from websites and Chrome extensions, then replay them from your terminal."
+    },
+    {
+      "name": "pbauth",
+      "url": "https://github.com/fcakyon/pbauth",
+      "repo": "fcakyon/pbauth",
+      "metrics": {
+        "stars": 1,
+        "forks": 0
+      },
+      "description": "PocketBase Go plugin and React component library for social sign-in, email auth, and account linking."
+    },
+    {
       "name": "Image Comparison",
       "url": "https://github.com/fcakyon/streamlit-image-comparison",
       "repo": "fcakyon/streamlit-image-comparison",
@@ -729,6 +749,20 @@
       }
     },
     {
+      "name": "Nopeflix",
+      "url": "https://nopeflix.com/",
+      "description": "Rewrite movie and TV scenes in real time on Netflix, Prime and Apple TV.",
+      "kind": "AI scene rewriting",
+      "featured": true,
+      "image": "https://cdn.akyonlabs.com/fcakyon/static/959c99e677505c3e/nopeflix.webp",
+      "animated_cards": {
+        "desktop-light": "https://cdn.akyonlabs.com/fcakyon/static/3aa3ede88229e16f/products-nopeflix-desktop-light.gif",
+        "desktop-dark": "https://cdn.akyonlabs.com/fcakyon/static/d27c53b4afe43c72/products-nopeflix-desktop-dark.gif",
+        "mobile-light": "https://cdn.akyonlabs.com/fcakyon/static/ff05437c22908112/products-nopeflix-mobile-light.gif",
+        "mobile-dark": "https://cdn.akyonlabs.com/fcakyon/static/e64a8a5dc39e51b1/products-nopeflix-mobile-dark.gif"
+      }
+    },
+    {
       "name": "OpenStage",
       "url": "https://stage.akyonlabs.com",
       "description": "Mix slides, live web demos and phone quizzes in one timeline.",
@@ -749,6 +783,11 @@
       "kind": "Family streaming",
       "image": "https://cdn.akyonlabs.com/fcakyon/static/9803386365a4827a/muvisafe.webp",
       "featured": true
+    },
+    {
+      "name": "pbauth",
+      "url": "https://pbauth.akyonlabs.com/",
+      "description": "Add social sign-in, email auth and account linking to PocketBase."
     },
     {
       "name": "Fast & Rational",
