@@ -437,7 +437,7 @@ def render_markdown(data: dict) -> None:
                 )
             elif section == "open_source":
                 stars = item.get("metrics", {}).get("stars")
-                total = f" ({stars:,} stars)" if stars is not None else ""
+                total = f" ({stars:,} star{'s' if stars != 1 else ''})" if stars is not None else ""
                 lines.append(f"- [{item['name']}]({item['url']}){total}: {item['description']}")
             else:
                 lines.append(f"- [{item['name']}]({item['url']}): {item['description']}")
