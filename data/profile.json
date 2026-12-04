@@ -72,8 +72,7 @@
         "downloads_month"
       ],
       "description": "World's most used real-time vision AI models across 7 tasks.",
-      "image": "https://cdn.akyonlabs.com/fcakyon/static/7a7fa3d57f1ffdc9/ultralytics.png",
-      "image_fit": "zoom-out",
+      "image": "https://cdn.akyonlabs.com/fcakyon/static/c7f54a9da49e9da2/ultralytics.webp",
       "featured": true,
       "metrics": {
         "stars": 63992,
@@ -89,7 +88,7 @@
         "stars": 54,
         "forks": 10
       },
-      "description": "A Rust package for using Claude Code with Claude, Codex, Kimi, Grok, and Cursor."
+      "description": "Use Claude Code with Claude, Codex, Kimi, Grok, and Cursor."
     },
     {
       "name": "Browser Network CLI",
@@ -99,7 +98,7 @@
         "stars": 2,
         "forks": 0
       },
-      "description": "Record and inspect network requests from websites and Chrome extensions, then replay them from your terminal."
+      "description": "Record, inspect, and replay Chrome network requests in your terminal."
     },
     {
       "name": "pbauth",
@@ -109,7 +108,7 @@
         "stars": 1,
         "forks": 0
       },
-      "description": "PocketBase Go plugin and React component library for social sign-in, email auth, and account linking."
+      "description": "PocketBase Go plugin and React UI for OAuth2, email auth, and account linking."
     },
     {
       "name": "Image Comparison",

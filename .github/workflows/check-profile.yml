@@ -1,0 +1,24 @@
+name: Check profile
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+
+jobs:
+  check-lists:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.0.1
+        with:
+          enable-cache: false
+      - id: chrome
+        uses: browser-actions/setup-chrome@v2
+      - name: Check Markdown lists
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: uv run scripts/render_profile.py --check-lists
