@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "scholar_profile": "RHGyDE0AAAAJ",
-  "scholar_citations": 2639,
+  "scholar_citations": 2662,
   "open_source": [
     {
       "name": "SAHI",
@@ -18,7 +18,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5cd08a7b180f9d7b/sahi.jpg",
       "featured": true,
       "metrics": {
-        "stars": 5627,
+        "stars": 5628,
         "forks": 796,
         "downloads_month": "139k"
       }
@@ -39,7 +39,7 @@
       "metrics": {
         "stars": 1226,
         "forks": 116,
-        "downloads_total": 93626
+        "downloads_total": 94679
       }
     },
     {
@@ -57,7 +57,7 @@
       "metrics": {
         "stars": 495,
         "forks": 42,
-        "downloads_total": 11996
+        "downloads_total": 12396
       },
       "traffic_branch": "traffic-data"
     },
@@ -76,8 +76,8 @@
       "image_fit": "zoom-out",
       "featured": true,
       "metrics": {
-        "stars": 63951,
-        "forks": 12067,
+        "stars": 63992,
+        "forks": 12070,
         "downloads_month": "5M"
       }
     },
@@ -253,7 +253,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/05c7b32d62953a16/yolo26.png",
       "featured": true,
       "metrics": {
-        "citations": 566
+        "citations": 585
       }
     },
     {
@@ -279,7 +279,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5309f012f4a5b21e/sahi.png",
       "featured": true,
       "metrics": {
-        "citations": 1200
+        "citations": 1201
       }
     },
     {
@@ -342,7 +342,7 @@
       "year": 2019,
       "scholar_id": "Tyk-4Ss8FVUC",
       "metrics": {
-        "citations": 172
+        "citations": 173
       }
     },
     {
@@ -382,7 +382,7 @@
       "year": 2022,
       "scholar_id": "IWHjjKOFINEC",
       "metrics": {
-        "citations": 12
+        "citations": 13
       }
     },
     {
@@ -412,7 +412,7 @@
       "year": 2018,
       "scholar_id": "qjMakFHDy7sC",
       "metrics": {
-        "citations": 33
+        "citations": 34
       }
     },
     {
