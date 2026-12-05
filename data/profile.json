@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "scholar_profile": "RHGyDE0AAAAJ",
-  "scholar_citations": 2662,
+  "scholar_citations": 2694,
   "open_source": [
     {
       "name": "SAHI",
@@ -18,9 +18,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5cd08a7b180f9d7b/sahi.jpg",
       "featured": true,
       "metrics": {
-        "stars": 5628,
+        "stars": 5631,
         "forks": 796,
-        "downloads_month": "139k"
+        "downloads_month": "138k"
       }
     },
     {
@@ -37,9 +37,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/b0644bb45f1eec90/claude-codex-settings.jpg",
       "featured": true,
       "metrics": {
-        "stars": 1226,
+        "stars": 1225,
         "forks": 116,
-        "downloads_total": 94679
+        "downloads_total": 96372
       }
     },
     {
@@ -55,9 +55,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5babc9779f5db358/labrat.png",
       "featured": true,
       "metrics": {
-        "stars": 495,
+        "stars": 498,
         "forks": 42,
-        "downloads_total": 12396
+        "downloads_total": 13674
       },
       "traffic_branch": "traffic-data"
     },
@@ -75,8 +75,8 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/c7f54a9da49e9da2/ultralytics.webp",
       "featured": true,
       "metrics": {
-        "stars": 63992,
-        "forks": 12070,
+        "stars": 64017,
+        "forks": 12075,
         "downloads_month": "5M"
       }
     },
@@ -176,7 +176,7 @@
       "repo": "fcakyon/yolov5-pip",
       "metrics": {
         "stars": 294,
-        "forks": 68
+        "forks": 69
       },
       "description": "A packaged YOLOv5 distribution with added utilities."
     },
@@ -272,7 +272,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/05c7b32d62953a16/yolo26.png",
       "featured": true,
       "metrics": {
-        "citations": 585
+        "citations": 608
       }
     },
     {
@@ -298,7 +298,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5309f012f4a5b21e/sahi.png",
       "featured": true,
       "metrics": {
-        "citations": 1201
+        "citations": 1208
       }
     },
     {
@@ -321,7 +321,7 @@
       "year": 2023,
       "scholar_id": "hC7cP41nSMkC",
       "metrics": {
-        "citations": 60
+        "citations": 61
       }
     },
     {
@@ -351,7 +351,7 @@
       "year": 2021,
       "scholar_id": "MXK_kJrjxJIC",
       "metrics": {
-        "citations": 273
+        "citations": 274
       }
     },
     {
