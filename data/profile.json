@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "scholar_profile": "RHGyDE0AAAAJ",
   "scholar_citations": 2694,
   "open_source": [
@@ -18,9 +18,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5cd08a7b180f9d7b/sahi.jpg",
       "featured": true,
       "metrics": {
-        "stars": 5631,
-        "forks": 796,
-        "downloads_month": "138k"
+        "stars": 5632,
+        "forks": 797,
+        "downloads_month": "136k"
       }
     },
     {
@@ -39,7 +39,7 @@
       "metrics": {
         "stars": 1225,
         "forks": 116,
-        "downloads_total": 96372
+        "downloads_total": 97680
       }
     },
     {
@@ -57,7 +57,7 @@
       "metrics": {
         "stars": 498,
         "forks": 42,
-        "downloads_total": 13674
+        "downloads_total": 13961
       },
       "traffic_branch": "traffic-data"
     },
@@ -75,8 +75,8 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/c7f54a9da49e9da2/ultralytics.webp",
       "featured": true,
       "metrics": {
-        "stars": 64017,
-        "forks": 12075,
+        "stars": 64034,
+        "forks": 12081,
         "downloads_month": "5M"
       }
     },
@@ -255,7 +255,7 @@
       "url": "https://github.com/ultralytics/lite",
       "repo": "ultralytics/lite",
       "metrics": {
-        "stars": 45,
+        "stars": 46,
         "forks": 7
       },
       "description": "A fast, local workspace for coding agents and your shell."
