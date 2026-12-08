@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "scholar_profile": "RHGyDE0AAAAJ",
-  "scholar_citations": 2706,
+  "scholar_citations": 2735,
   "open_source": [
     {
       "name": "SAHI",
@@ -18,9 +18,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5cd08a7b180f9d7b/sahi.jpg",
       "featured": true,
       "metrics": {
-        "stars": 5635,
-        "forks": 795,
-        "downloads_month": "136k"
+        "stars": 5636,
+        "forks": 796,
+        "downloads_month": "138k"
       }
     },
     {
@@ -39,7 +39,7 @@
       "metrics": {
         "stars": 1226,
         "forks": 116,
-        "downloads_total": 99599
+        "downloads_total": 100959
       }
     },
     {
@@ -57,7 +57,7 @@
       "metrics": {
         "stars": 499,
         "forks": 42,
-        "downloads_total": 14232
+        "downloads_total": 14687
       },
       "traffic_branch": "traffic-data"
     },
@@ -75,8 +75,8 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/c7f54a9da49e9da2/ultralytics.webp",
       "featured": true,
       "metrics": {
-        "stars": 64058,
-        "forks": 12083,
+        "stars": 64090,
+        "forks": 12089,
         "downloads_month": "5M"
       }
     },
@@ -272,7 +272,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/05c7b32d62953a16/yolo26.png",
       "featured": true,
       "metrics": {
-        "citations": 614
+        "citations": 632
       }
     },
     {
@@ -298,7 +298,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5309f012f4a5b21e/sahi.png",
       "featured": true,
       "metrics": {
-        "citations": 1213
+        "citations": 1222
       }
     },
     {
@@ -351,7 +351,7 @@
       "year": 2021,
       "scholar_id": "MXK_kJrjxJIC",
       "metrics": {
-        "citations": 274
+        "citations": 275
       }
     },
     {
@@ -391,7 +391,7 @@
       "year": 2023,
       "scholar_id": "M3ejUd6NZC8C",
       "metrics": {
-        "citations": 15
+        "citations": 16
       }
     },
     {
