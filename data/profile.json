@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "scholar_profile": "RHGyDE0AAAAJ",
   "scholar_citations": 2790,
   "open_source": [
@@ -18,7 +18,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5cd08a7b180f9d7b/sahi.jpg",
       "featured": true,
       "metrics": {
-        "stars": 5642,
+        "stars": 5643,
         "forks": 799,
         "downloads_month": "140k"
       }
@@ -39,7 +39,7 @@
       "metrics": {
         "stars": 1228,
         "forks": 118,
-        "downloads_total": 103186
+        "downloads_total": 104676
       }
     },
     {
@@ -55,9 +55,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5babc9779f5db358/labrat.png",
       "featured": true,
       "metrics": {
-        "stars": 502,
+        "stars": 503,
         "forks": 42,
-        "downloads_total": 15368
+        "downloads_total": 16188
       },
       "traffic_branch": "traffic-data"
     },
@@ -75,7 +75,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/c7f54a9da49e9da2/ultralytics.webp",
       "featured": true,
       "metrics": {
-        "stars": 64195,
+        "stars": 64211,
         "forks": 12092,
         "downloads_month": "6M"
       }
@@ -85,8 +85,8 @@
       "url": "https://github.com/fcakyon/claude-code-with-codex",
       "repo": "fcakyon/claude-code-with-codex",
       "metrics": {
-        "stars": 55,
-        "forks": 10
+        "stars": 56,
+        "forks": 11
       },
       "description": "Use Claude Code with Claude, Codex, Kimi, Grok, and Cursor."
     },
