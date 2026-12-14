@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "scholar_profile": "RHGyDE0AAAAJ",
   "scholar_citations": 2817,
   "open_source": [
@@ -19,7 +19,7 @@
       "featured": true,
       "metrics": {
         "stars": 5644,
-        "forks": 800,
+        "forks": 801,
         "downloads_month": "140k"
       }
     },
@@ -55,7 +55,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5babc9779f5db358/labrat.png",
       "featured": true,
       "metrics": {
-        "stars": 503,
+        "stars": 504,
         "forks": 42,
         "downloads_total": 16188
       },
@@ -75,8 +75,8 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/c7f54a9da49e9da2/ultralytics.webp",
       "featured": true,
       "metrics": {
-        "stars": 64228,
-        "forks": 12094,
+        "stars": 64236,
+        "forks": 12096,
         "downloads_month": "6M"
       }
     },
