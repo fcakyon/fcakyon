@@ -18,8 +18,8 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5cd08a7b180f9d7b/sahi.jpg",
       "featured": true,
       "metrics": {
-        "stars": 5644,
-        "forks": 801,
+        "stars": 5648,
+        "forks": 804,
         "downloads_month": "140k"
       }
     },
@@ -39,7 +39,7 @@
       "metrics": {
         "stars": 1228,
         "forks": 118,
-        "downloads_total": 104676
+        "downloads_total": 107050
       }
     },
     {
@@ -55,9 +55,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5babc9779f5db358/labrat.png",
       "featured": true,
       "metrics": {
-        "stars": 504,
+        "stars": 505,
         "forks": 42,
-        "downloads_total": 16188
+        "downloads_total": 17064
       },
       "traffic_branch": "traffic-data"
     },
@@ -75,8 +75,8 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/c7f54a9da49e9da2/ultralytics.webp",
       "featured": true,
       "metrics": {
-        "stars": 64236,
-        "forks": 12096,
+        "stars": 64260,
+        "forks": 12095,
         "downloads_month": "6M"
       }
     },
