@@ -794,6 +794,20 @@
       "description": "Check drug and disease interactions as you build a prescription."
     },
     {
+      "name": "Nizam",
+      "url": "https://nizam.akyonlabs.com/",
+      "description": "Manage residency rotations, leave, tasks and letters in one plan.",
+      "kind": "Residency planning",
+      "featured": true,
+      "image": "https://cdn.akyonlabs.com/fcakyon/static/eb253f3830ff7c34/nizam.webp",
+      "animated_cards": {
+        "desktop-light": "https://cdn.akyonlabs.com/fcakyon/static/87cbd5fbbb144ea6/products-nizam-desktop-light.gif",
+        "desktop-dark": "https://cdn.akyonlabs.com/fcakyon/static/e1911d449bd5787e/products-nizam-desktop-dark.gif",
+        "mobile-light": "https://cdn.akyonlabs.com/fcakyon/static/c8c86618c16ec12f/products-nizam-mobile-light.gif",
+        "mobile-dark": "https://cdn.akyonlabs.com/fcakyon/static/9add732d44dca1f9/products-nizam-mobile-dark.gif"
+      }
+    },
+    {
       "name": "Orc-hestrator",
       "url": "https://orc.akyonlabs.com",
       "description": "Reserve GPUs and track training runs across machines.",
