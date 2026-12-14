@@ -451,13 +451,23 @@ def render_readme(data: dict, cards: dict[str, str]) -> None:
     if not marker or not end:
         raise RuntimeError("README card markers are missing")
 
+    rounded_citations = (data["scholar_citations"] // 100) * 100
+    updated_before, replacements = re.subn(
+        r"my research has \[[\d,]+\+ citations\]",
+        f"my research has [{rounded_citations:,}+ citations]",
+        before,
+        count=1,
+    )
+    if replacements != 1:
+        raise RuntimeError("README citation summary pattern not found")
+
     lines = []
     for section, config in SECTIONS.items():
         lines.extend([f"## {config['title'].lower()}", "", "<p>"])
         lines.extend(render_picture(config, item, cards) for item in data[section] if item.get("featured"))
         lines.extend(["</p>", "", f"[{config['view']}]({config['page']})", ""])
     gallery = "\n".join(lines).rstrip()
-    path.write_text(f"{before}{README_START}\n\n{gallery}\n\n{README_END}{after}")
+    path.write_text(f"{updated_before}{README_START}\n\n{gallery}\n\n{README_END}{after}")
 
 
 def format_section_bullets(section: str, items: list[dict]) -> list[str]:
