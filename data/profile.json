@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-16",
   "scholar_profile": "RHGyDE0AAAAJ",
-  "scholar_citations": 2817,
+  "scholar_citations": 2845,
   "open_source": [
     {
       "name": "SAHI",
@@ -19,8 +19,8 @@
       "featured": true,
       "metrics": {
         "stars": 5648,
-        "forks": 804,
-        "downloads_month": "140k"
+        "forks": 805,
+        "downloads_month": "142k"
       }
     },
     {
@@ -37,7 +37,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/b0644bb45f1eec90/claude-codex-settings.jpg",
       "featured": true,
       "metrics": {
-        "stars": 1228,
+        "stars": 1229,
         "forks": 118,
         "downloads_total": 107050
       }
@@ -55,7 +55,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5babc9779f5db358/labrat.png",
       "featured": true,
       "metrics": {
-        "stars": 505,
+        "stars": 506,
         "forks": 42,
         "downloads_total": 17064
       },
@@ -75,8 +75,8 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/c7f54a9da49e9da2/ultralytics.webp",
       "featured": true,
       "metrics": {
-        "stars": 64260,
-        "forks": 12095,
+        "stars": 64280,
+        "forks": 12100,
         "downloads_month": "6M"
       }
     },
@@ -85,7 +85,7 @@
       "url": "https://github.com/fcakyon/claude-code-with-codex",
       "repo": "fcakyon/claude-code-with-codex",
       "metrics": {
-        "stars": 56,
+        "stars": 57,
         "forks": 11
       },
       "description": "Use Claude Code with Claude, Codex, Kimi, Grok, and Cursor."
@@ -272,7 +272,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/05c7b32d62953a16/yolo26.png",
       "featured": true,
       "metrics": {
-        "citations": 687
+        "citations": 706
       }
     },
     {
@@ -298,7 +298,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5309f012f4a5b21e/sahi.png",
       "featured": true,
       "metrics": {
-        "citations": 1243
+        "citations": 1251
       }
     },
     {
@@ -321,7 +321,7 @@
       "year": 2023,
       "scholar_id": "hC7cP41nSMkC",
       "metrics": {
-        "citations": 61
+        "citations": 62
       }
     },
     {
