@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "scholar_profile": "RHGyDE0AAAAJ",
-  "scholar_citations": 2845,
+  "scholar_citations": 2858,
   "open_source": [
     {
       "name": "SAHI",
@@ -18,9 +18,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5cd08a7b180f9d7b/sahi.jpg",
       "featured": true,
       "metrics": {
-        "stars": 5653,
+        "stars": 5656,
         "forks": 807,
-        "downloads_month": "147k"
+        "downloads_month": "148k"
       }
     },
     {
@@ -39,7 +39,7 @@
       "metrics": {
         "stars": 1231,
         "forks": 118,
-        "downloads_total": 113374
+        "downloads_total": 114157
       }
     },
     {
@@ -55,9 +55,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5babc9779f5db358/labrat.png",
       "featured": true,
       "metrics": {
-        "stars": 508,
+        "stars": 509,
         "forks": 42,
-        "downloads_total": 20444
+        "downloads_total": 21493
       },
       "traffic_branch": "traffic-data"
     },
@@ -75,8 +75,8 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/c7f54a9da49e9da2/ultralytics.webp",
       "featured": true,
       "metrics": {
-        "stars": 64332,
-        "forks": 12106,
+        "stars": 64359,
+        "forks": 12107,
         "downloads_month": "6M"
       }
     },
@@ -85,7 +85,7 @@
       "url": "https://github.com/fcakyon/claude-code-with-codex",
       "repo": "fcakyon/claude-code-with-codex",
       "metrics": {
-        "stars": 57,
+        "stars": 58,
         "forks": 11
       },
       "description": "Use Claude Code with Claude, Codex, Kimi, Grok, and Cursor."
@@ -272,7 +272,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/05c7b32d62953a16/yolo26.png",
       "featured": true,
       "metrics": {
-        "citations": 706
+        "citations": 715
       }
     },
     {
@@ -298,7 +298,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5309f012f4a5b21e/sahi.png",
       "featured": true,
       "metrics": {
-        "citations": 1251
+        "citations": 1255
       }
     },
     {
