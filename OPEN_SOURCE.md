@@ -11,6 +11,7 @@ Packages, developer tools, research code, and applications I maintain or created
 - [Claude Code with Codex](https://github.com/fcakyon/claude-code-with-codex) (58 stars): Use Claude Code with Claude, Codex, Kimi, Grok, and Cursor.
 - [Browser Network CLI](https://github.com/fcakyon/browser-network-cli) (2 stars): Record, inspect, and replay Chrome network requests in your terminal.
 - [pbauth](https://github.com/fcakyon/pbauth) (1 star): PocketBase Go plugin and React UI for OAuth2, email auth, and account linking.
+- [Kalan](https://github.com/fcakyon/kalan) (0 stars): Track usage, resets, and API credits for Codex, Claude, and Antigravity.
 - [Image Comparison](https://github.com/fcakyon/streamlit-image-comparison) (255 stars): A responsive before-and-after image component.
 - [SafeText](https://github.com/viddexa/safetext) (59 stars): Profanity detection and filtering for 13 languages.
 - [Moderators](https://github.com/viddexa/moderators) (8 stars): Run content moderation models through one Python API or CLI.

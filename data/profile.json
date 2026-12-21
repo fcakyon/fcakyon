@@ -111,6 +111,16 @@
       "description": "PocketBase Go plugin and React UI for OAuth2, email auth, and account linking."
     },
     {
+      "name": "Kalan",
+      "url": "https://github.com/fcakyon/kalan",
+      "repo": "fcakyon/kalan",
+      "metrics": {
+        "stars": 0,
+        "forks": 0
+      },
+      "description": "Track usage, resets, and API credits for Codex, Claude, and Antigravity."
+    },
+    {
       "name": "Image Comparison",
       "url": "https://github.com/fcakyon/streamlit-image-comparison",
       "repo": "fcakyon/streamlit-image-comparison",
