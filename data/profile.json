@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "scholar_profile": "RHGyDE0AAAAJ",
-  "scholar_citations": 2961,
+  "scholar_citations": 3008,
   "open_source": [
     {
       "name": "SAHI",
@@ -18,9 +18,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5cd08a7b180f9d7b/sahi.jpg",
       "featured": true,
       "metrics": {
-        "stars": 5659,
-        "forks": 813,
-        "downloads_month": "147k"
+        "stars": 5660,
+        "forks": 817,
+        "downloads_month": "144k"
       }
     },
     {
@@ -37,9 +37,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/b0644bb45f1eec90/claude-codex-settings.jpg",
       "featured": true,
       "metrics": {
-        "stars": 1234,
+        "stars": 1238,
         "forks": 117,
-        "downloads_total": 122282
+        "downloads_total": 125920
       }
     },
     {
@@ -57,7 +57,7 @@
       "metrics": {
         "stars": 512,
         "forks": 42,
-        "downloads_total": 26638
+        "downloads_total": 29089
       },
       "traffic_branch": "traffic-data"
     },
@@ -75,8 +75,8 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/c7f54a9da49e9da2/ultralytics.webp",
       "featured": true,
       "metrics": {
-        "stars": 64517,
-        "forks": 12152,
+        "stars": 64536,
+        "forks": 12146,
         "downloads_month": "6M"
       }
     },
@@ -282,7 +282,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/05c7b32d62953a16/yolo26.png",
       "featured": true,
       "metrics": {
-        "citations": 772
+        "citations": 799
       }
     },
     {
@@ -308,7 +308,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5309f012f4a5b21e/sahi.png",
       "featured": true,
       "metrics": {
-        "citations": 1297
+        "citations": 1316
       }
     },
     {
@@ -321,7 +321,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/2355f736840bebd5/llm-evaluation.png",
       "featured": true,
       "metrics": {
-        "citations": 26
+        "citations": 27
       }
     },
     {
