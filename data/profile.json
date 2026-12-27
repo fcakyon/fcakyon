@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "scholar_profile": "RHGyDE0AAAAJ",
-  "scholar_citations": 3027,
+  "scholar_citations": 3038,
   "open_source": [
     {
       "name": "SAHI",
@@ -18,8 +18,8 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5cd08a7b180f9d7b/sahi.jpg",
       "featured": true,
       "metrics": {
-        "stars": 5662,
-        "forks": 816,
+        "stars": 5663,
+        "forks": 818,
         "downloads_month": "138k"
       }
     },
@@ -39,7 +39,7 @@
       "metrics": {
         "stars": 1238,
         "forks": 117,
-        "downloads_total": 127178
+        "downloads_total": 127909
       }
     },
     {
@@ -55,9 +55,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5babc9779f5db358/labrat.png",
       "featured": true,
       "metrics": {
-        "stars": 512,
+        "stars": 513,
         "forks": 42,
-        "downloads_total": 29986
+        "downloads_total": 31096
       },
       "traffic_branch": "traffic-data"
     },
@@ -75,8 +75,8 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/c7f54a9da49e9da2/ultralytics.webp",
       "featured": true,
       "metrics": {
-        "stars": 64553,
-        "forks": 12149,
+        "stars": 64564,
+        "forks": 12158,
         "downloads_month": "6M"
       }
     },
@@ -85,7 +85,7 @@
       "url": "https://github.com/fcakyon/claude-code-with-codex",
       "repo": "fcakyon/claude-code-with-codex",
       "metrics": {
-        "stars": 60,
+        "stars": 61,
         "forks": 11
       },
       "description": "Use Claude Code with Claude, Codex, Kimi, Grok, and Cursor."
@@ -115,7 +115,7 @@
       "url": "https://github.com/fcakyon/kalan",
       "repo": "fcakyon/kalan",
       "metrics": {
-        "stars": 1,
+        "stars": 3,
         "forks": 0
       },
       "description": "Track usage, resets, and API credits for Codex, Claude, and Antigravity."
@@ -282,7 +282,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/05c7b32d62953a16/yolo26.png",
       "featured": true,
       "metrics": {
-        "citations": 816
+        "citations": 823
       }
     },
     {
@@ -308,7 +308,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5309f012f4a5b21e/sahi.png",
       "featured": true,
       "metrics": {
-        "citations": 1318
+        "citations": 1320
       }
     },
     {
@@ -371,7 +371,7 @@
       "year": 2019,
       "scholar_id": "Tyk-4Ss8FVUC",
       "metrics": {
-        "citations": 174
+        "citations": 175
       }
     },
     {
@@ -431,7 +431,7 @@
       "year": 2020,
       "scholar_id": "UebtZRa9Y70C",
       "metrics": {
-        "citations": 42
+        "citations": 43
       }
     },
     {
