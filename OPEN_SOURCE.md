@@ -4,11 +4,11 @@
 
 Packages, developer tools, research code, and applications I maintain or created.
 
-- [SAHI](https://github.com/obss/sahi) (5,663 stars): Sliced inference for small object detection.
-- [Claude & Codex Settings](https://github.com/fcakyon/claude-codex-settings) (1,238 stars): Teaches your AI agent coding best practices.
-- [Lab Rat](https://github.com/fcakyon/labrat) (513 stars): Teaches AI agents how to conduct research like a PhD.
-- [Ultralytics](https://github.com/ultralytics/ultralytics) (64,564 stars): World's most used real-time vision AI models across 7 tasks.
-- [Claude Code with Codex](https://github.com/fcakyon/claude-code-with-codex) (61 stars): Use Claude Code with Claude, Codex, Kimi, Grok, and Cursor.
+- [SAHI](https://github.com/obss/sahi) (5,670 stars): Sliced inference for small object detection.
+- [Claude & Codex Settings](https://github.com/fcakyon/claude-codex-settings) (1,239 stars): Teaches your AI agent coding best practices.
+- [Lab Rat](https://github.com/fcakyon/labrat) (515 stars): Teaches AI agents how to conduct research like a PhD.
+- [Ultralytics](https://github.com/ultralytics/ultralytics) (64,595 stars): World's most used real-time vision AI models across 7 tasks.
+- [Claude Code with Codex](https://github.com/fcakyon/claude-code-with-codex) (62 stars): Use Claude Code with Claude, Codex, Kimi, Grok, and Cursor.
 - [Browser Network CLI](https://github.com/fcakyon/browser-network-cli) (2 stars): Record, inspect, and replay Chrome network requests in your terminal.
 - [pbauth](https://github.com/fcakyon/pbauth) (1 star): PocketBase Go plugin and React UI for OAuth2, email auth, and account linking.
 - [Kalan](https://github.com/fcakyon/kalan) (3 stars): Track usage, resets, and API credits for Codex, Claude, and Antigravity.
