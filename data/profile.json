@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "scholar_profile": "RHGyDE0AAAAJ",
   "scholar_citations": 3060,
   "open_source": [
@@ -18,9 +18,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5cd08a7b180f9d7b/sahi.jpg",
       "featured": true,
       "metrics": {
-        "stars": 5670,
-        "forks": 820,
-        "downloads_month": "136k"
+        "stars": 5671,
+        "forks": 819,
+        "downloads_month": "138k"
       }
     },
     {
@@ -38,8 +38,8 @@
       "featured": true,
       "metrics": {
         "stars": 1239,
-        "forks": 117,
-        "downloads_total": 129548
+        "forks": 118,
+        "downloads_total": 131188
       }
     },
     {
@@ -57,7 +57,7 @@
       "metrics": {
         "stars": 515,
         "forks": 42,
-        "downloads_total": 32152
+        "downloads_total": 33323
       },
       "traffic_branch": "traffic-data"
     },
@@ -75,8 +75,8 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/c7f54a9da49e9da2/ultralytics.webp",
       "featured": true,
       "metrics": {
-        "stars": 64595,
-        "forks": 12167,
+        "stars": 64620,
+        "forks": 12175,
         "downloads_month": "6M"
       }
     },
