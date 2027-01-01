@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "scholar_profile": "RHGyDE0AAAAJ",
-  "scholar_citations": 3084,
+  "scholar_citations": 3108,
   "open_source": [
     {
       "name": "SAHI",
@@ -18,9 +18,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5cd08a7b180f9d7b/sahi.jpg",
       "featured": true,
       "metrics": {
-        "stars": 5672,
-        "forks": 822,
-        "downloads_month": "140k"
+        "stars": 5673,
+        "forks": 824,
+        "downloads_month": "137k"
       }
     },
     {
@@ -37,9 +37,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/b0644bb45f1eec90/claude-codex-settings.jpg",
       "featured": true,
       "metrics": {
-        "stars": 1242,
+        "stars": 1244,
         "forks": 118,
-        "downloads_total": 135057
+        "downloads_total": 138262
       }
     },
     {
@@ -57,7 +57,7 @@
       "metrics": {
         "stars": 515,
         "forks": 42,
-        "downloads_total": 35565
+        "downloads_total": 36430
       },
       "traffic_branch": "traffic-data"
     },
@@ -75,8 +75,8 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/c7f54a9da49e9da2/ultralytics.webp",
       "featured": true,
       "metrics": {
-        "stars": 64660,
-        "forks": 12188,
+        "stars": 64671,
+        "forks": 12191,
         "downloads_month": "6M"
       }
     },
@@ -282,7 +282,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/05c7b32d62953a16/yolo26.png",
       "featured": true,
       "metrics": {
-        "citations": 855
+        "citations": 868
       }
     },
     {
@@ -308,7 +308,7 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5309f012f4a5b21e/sahi.png",
       "featured": true,
       "metrics": {
-        "citations": 1333
+        "citations": 1343
       }
     },
     {
@@ -361,7 +361,7 @@
       "year": 2021,
       "scholar_id": "MXK_kJrjxJIC",
       "metrics": {
-        "citations": 280
+        "citations": 281
       }
     },
     {
