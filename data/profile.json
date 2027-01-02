@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "scholar_profile": "RHGyDE0AAAAJ",
   "scholar_citations": 3108,
   "open_source": [
@@ -18,9 +18,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/5cd08a7b180f9d7b/sahi.jpg",
       "featured": true,
       "metrics": {
-        "stars": 5673,
-        "forks": 824,
-        "downloads_month": "137k"
+        "stars": 5672,
+        "forks": 826,
+        "downloads_month": "133k"
       }
     },
     {
@@ -37,9 +37,9 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/b0644bb45f1eec90/claude-codex-settings.jpg",
       "featured": true,
       "metrics": {
-        "stars": 1244,
+        "stars": 1245,
         "forks": 118,
-        "downloads_total": 138262
+        "downloads_total": 140053
       }
     },
     {
@@ -57,7 +57,7 @@
       "metrics": {
         "stars": 515,
         "forks": 42,
-        "downloads_total": 36430
+        "downloads_total": 37165
       },
       "traffic_branch": "traffic-data"
     },
@@ -75,8 +75,8 @@
       "image": "https://cdn.akyonlabs.com/fcakyon/static/c7f54a9da49e9da2/ultralytics.webp",
       "featured": true,
       "metrics": {
-        "stars": 64671,
-        "forks": 12191,
+        "stars": 64684,
+        "forks": 12200,
         "downloads_month": "6M"
       }
     },
@@ -266,7 +266,7 @@
       "repo": "ultralytics/lite",
       "metrics": {
         "stars": 50,
-        "forks": 7
+        "forks": 8
       },
       "description": "A fast, local workspace for coding agents and your shell."
     }
